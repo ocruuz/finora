@@ -1,0 +1,63 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.dashboard{
+    background-color: #0b0F0E;
+}
+.filtros{
+color:#E5E7EB;
+padding: 9px;
+}
+.filtros .Btn-filtro{
+background-color: #151A19;
+border: 1px  solid #232b29;
+color: #E5E7EB;
+border-radius: 5px;
+padding: 5px;
+margin-top: 14px;
+}
+.financial-cards{
+    display: flex;
+    gap: 20px;
+    padding: 12px;
+}
+.cards{
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #151A19;
+    border: 1px  solid #232b29;
+    color: #E5E7EB;
+}
+.card-saldo p{
+color: #10b981;
+margin-top: 19px;
+}
+.card-receita p{
+color: #10b981;
+margin-top: 19px;
+}
+.card-receita h2{
+color: #10b981;
+margin-bottom: 6px;
+}
+.card-receita span{
+color: #10b981;
+}
+.card-despesas p{
+color: #10b981;
+margin-top: 19px;
+}
+.card-despesas h2{
+color: rgb(219, 17, 17);
+margin-bottom: 6px;
+}
+.card-despesas span{
+color: rgb(219, 17, 17);
+}
+
+.card-resultado p{
+color: #10b981;
+}

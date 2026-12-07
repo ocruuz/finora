@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finora | Gestão Financeira</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+ <aside>
+    <div class="logo-finora">
+        <img src="assets/logofinora.PNG" alt="logo da finora">
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Visão Geral</span>
+                </a>
+            </li>
+              <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Transações</span>
+                </a>
+            </li>
+              <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Receitas</span>
+                </a>
+            </li>
+              <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Despesas</span>
+                </a>
+            </li>
+              <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Relatórios</span>
+                </a>
+            </li>
+             <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Categorias</span>
+                </a>
+            </li>
+             <li class="item-sidebar">
+                <a href="#">
+                    <span class="sidebar-icon"></span>
+                    <span class="sidebar-txt">Configurações</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+ </aside>
+<header>
+    <h1>Visão Geral</h1>
+    <input type="search" class="search-input" placeholder="Pesquisar Transações...">
+    <a href="#nova-transacao">+ Nova Transação</a> 
+    <button type="button" class="btn-bell" aria-label="notificações"></button>
+    <div class="perfil">
+     <img src="assets/userprofile.jpeg" alt="foto do usuário">
+     <span>Gustavo Cruz</span>
+     <span>Conta Pessoal</span>
+    </div>
+</header>
+<main>
+<div class="dashboard">
+<section class="filtros">
+<form>
+<h2>Filtros</h2>
+<div>
+<label for="periodo">Período:</label>
+<select id="periodo" name="periodo">
+    <option value="">Selecione:</option>
+    <option value="hoje">Hoje</option>
+    <option value="ultimos-sete">Últimos 7 dias</option>
+    <option value="mes">Mês atual</option>
+    <option value="personalizado">Período Personalizado</option>
+</select>
+</div>
+<div>
+<label for="tipo">Tipo:</label>
+<select id="tipo" name="tipo">
+    <option value="">Selecione:</option>
+    <option value="todos">Todos</option>
+    <option value="receitas">Receitas</option>
+    <option value="despesas">Despesas</option>
+</select>
+</div>
+<div>
+<label for="categoria">Categoria:</label>
+<select id="categoria" name="categoria">
+    <option value="">Selecione:</option>
+    <option value="todas">Todas</option>
+    <option value="vendas">Vendas</option>
+    <option value="moradia">Moradia</option>
+    <option value="alimentacao">Alimentação</option>
+    <option value="contas">Contas</option>
+</select>
+</div>
+<button type="button" class="Btn-filtro">Aplicar filtros</button>
+</form>
+</section>
+<section class="financial-cards">
+<div class="cards card-saldo">
+    <h2>Saldo Total</h2>
+    <span>R$ 5.300,00</span>
+    <p class="variacao-boa">↑ 12,5% em relação ao mês anterior</p>
+</div>
+<div class="cards card-receita">
+    <h2>Receitas</h2>
+    <span>R$ 2.500,00</span>
+    <p class="variacao-boa">↑ 8,2% em relação ao mês anterior</p>
+</div>
+<div class="cards card-despesas">
+    <h2>Despesas</h2>
+    <span>R$ 800,00</span>
+    <p class="variacao-ruim">↑ 5,4% em relação ao mês anterior</p>
+</div>
+<div class="cards card-resultado">
+    <h2>Resultado Financeiro</h2>
+    <span>R$ 1.700,00</span>
+    <p class="variacao-boa">↑ 10,2% em relação ao mês anterior</p>
+</div>
+</section>
+</div>
+<section class="graficos">
+ <h2>Receitas x Despesas</h2>
+ <p>comparativo dos últimos 6 meses</p>
+ <div class="graficos-receitas-despesas"></div>
+</section>
+<section class="transacoes">
+<h2>Transações Recentes</h2>
+<a href="#">Ver Todas</a>
+<table>
+  <thead>
+<tr>
+<th>Descrição</th>
+<th>Categoria</th>
+<th>Data</th>
+<th>Valor</th>
+</tr>
+  </thead>
+<tbody>
+<tr>
+    <td>Venda de controle Xbox</td>
+    <td>Vendas</td>
+    <td>20/11/2026</td>
+    <td class="valor-positivo">+R$250,00</td>
+</tr>
+<tr>
+    <td>Aluguel</td>
+    <td>Moradia</td>
+    <td>18/11/2026</td>
+    <td class="valor-negativo">-R$400,00</td>
+</tr>
+<tr>
+    <td>Venda de óculos de sol</td>
+    <td>Vendas</td>
+    <td>15/11/2026</td>
+    <td class="valor-positivo">+R$250,00</td>
+</tr>
+<tr>
+    <td>Mercado</td>
+    <td>Alimentação</td>
+    <td>12/11/2026</td>
+    <td class="valor-negativo">-R$220,00</td>
+</tr>
+<tr>
+    <td>Internet</td>
+    <td>Contas</td>
+    <td>10/11/2026</td>
+    <td class="valor-negativo">-R$100,00</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="nova-transacao">
+<form>
+<h2>Nova Transação</h2>
+<div>
+<label for="nome-transacao">Nome:</label>
+<input type="text" id="nome-transacao" placeholder="Digite o nome da sua Transação..." required>
+</div>
+<div>
+<label for="valor-transacao">Valor:</label>
+<input type="number" id="valor-transacao" placeholder="Digite o valor da sua Transação..." step="0.01" min="0.01" required>
+</div>
+<div>
+<label for="cate-transacao">Categoria</label>
+<select name="cate-transacao" id="cate-transacao" required>
+    <option value="">Selecione Uma Opção</option>
+    <option value="vendas">Vendas</option>
+    <option value="moradia">Moradia</option>
+    <option value="alimentacao">Alimentação</option>
+    <option value="contas">Contas</option>
+</select>
+</div>
+<div>
+<label for="data-transacao">Data da Transação:</label>
+<input type="date" id="data-transacao" required>
+</div>
+<div>
+<label for="receitas">Receita</label>
+<input type="radio" id="receitas" name="tipo" value="receitas" required>
+<label for="despesas">Despesa</label>
+<input type="radio" id="despesas" name="tipo" value="despesas">
+</div>
+<button type="submit">Lançar</button>
+</form>
+</section>
+</main>
+</div>
+<footer>
+<h2>Finora</h2>
+<p>Gestão Financeira simples para o seu dia a dia.</p>
+  <nav class="footer-nav">
+    <a href="#">Visão Geral</a>
+    <a href="#">Transações</a>
+    <a href="#">Receitas</a>
+    <a href="#">Despesas</a>
+    <a href="#">Relatórios</a>
+    <a href="#">Categorias</a>
+    <a href="#">Configurações</a>
+    </nav>
+ <span>© 2026 Finora. Desenvolvido por Gustavo Cruz.</span>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
