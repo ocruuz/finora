@@ -59,18 +59,24 @@
         </ul>
     </nav>
  </aside>
+<main>
 <header>
+    <div class="titulovisao">
     <h1>Visão Geral</h1>
     <input type="search" class="search-input" placeholder="Pesquisar Transações...">
+    </div>
+    <div class="acoes">
     <a href="#nova-transacao">+ Nova Transação</a> 
     <button type="button" class="btn-bell" aria-label="notificações"></button>
     <div class="perfil">
      <img src="assets/userprofile.jpeg" alt="foto do usuário">
+     <div class="spanperfil">
      <span>Gustavo Cruz</span>
      <span>Conta Pessoal</span>
+     </div>
+    </div>
     </div>
 </header>
-<main>
 <div class="dashboard">
 <section class="filtros">
 <form>
@@ -131,6 +137,7 @@
 </div>
 </section>
 </div>
+<div class="graficosetrans">
 <section class="graficos">
  <h2>Receitas x Despesas</h2>
  <p>comparativo dos últimos 6 meses</p>
@@ -139,6 +146,7 @@
 <section class="transacoes">
 <h2>Transações Recentes</h2>
 <a href="#">Ver Todas</a>
+</div>
 <table>
   <thead>
 <tr>
@@ -182,7 +190,7 @@
 </tbody>
 </table>
 </section>
-<section class="nova-transacao">
+<section id="nova-transacao">
 <form>
 <h2>Nova Transação</h2>
 <div>
@@ -216,7 +224,6 @@
 <button type="submit">Lançar</button>
 </form>
 </section>
-</main>
 </div>
 <footer>
 <h2>Finora</h2>
@@ -232,6 +239,7 @@
     </nav>
  <span>© 2026 Finora. Desenvolvido por Gustavo Cruz.</span>
 </footer>
+</main>
 <script src="js/script.js"></script>
 </body>
 </html>
