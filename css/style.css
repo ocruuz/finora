@@ -32,6 +32,7 @@ padding: 21px 8px;
 font-size: 18px;
 font-weight: 500;
 color:#e6edeb;
+transition: background-color 0.3s ease, color 0.3s ease;
 }
 .sidebar-nav a:hover{
 background-color: #17201e;
@@ -76,6 +77,7 @@ color: #e6edeb;
 border: 1px  solid #232b29;
 border-radius: 6px;
 padding: 5px;
+transition: background-color 0.3s ease, color 0.3s ease;
 }
 .acoes a:hover{
 background-color: #17201e;
