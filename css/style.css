@@ -44,6 +44,9 @@ max-width: 100%;
 height: auto;
 padding: 10px;
 }
+body{
+background-color:#0b0F0E;
+}
 main{
 background-color:#0b0F0E;
 margin-left: 240px;
@@ -61,6 +64,7 @@ background-color: #141c1a;
 border: 1px solid #1f2a27;
 border-radius: 6px;
 padding: 3px;
+color: #e6edeb;
 }
 .search-input::placeholder{
 color: #6b7a76;
@@ -136,7 +140,7 @@ color: #10b981;
 margin-top: 19px;
 }
 .card-receita h2{
-color: #10b981;
+color: #34d399;
 margin-bottom: 10px;
 }
 .card-despesas p{
@@ -158,4 +162,72 @@ margin-top: 19px;
 background-color: #0b0F0E;
 color: #e6edeb;
 padding: 12px;
+}
+.transacoes a{
+text-decoration: none;
+background-color: #151A19;
+border: 1px  solid #232b29;
+color: #e6edeb;
+border-radius: 5px;
+padding: 5px;
+display: inline-block;
+margin-top: 5px;
+transition: 0.3s ease;
+}
+.transacoes a:hover{
+background-color: #16201d;
+}
+table{
+color: #e6edeb;
+padding: 2px;
+background-color:#111816;
+margin-left: 16px;
+border-radius: 4px;
+}
+table thead{
+background-color: #16201D;
+color: #8FA39D;
+}
+table tbody{
+color: #e6edeb;
+}
+table tr{
+background-color: #1f2b28;
+transition: 0.3s ease;
+}
+table tr:hover{
+background-color: #16201d;
+}
+table td{
+padding: 4px;
+}
+table .valor-positivo{
+color: #34d399;
+}
+table .valor-negativo{
+color: #f87171;
+}
+footer{
+text-align: center;
+margin-left: 240px;
+padding: 16px;
+background-color:#0b0F0E;
+color: #e6edeb;
+}
+footer nav{
+margin-top: 8px;
+margin-bottom: 8px;
+}
+footer a{
+text-decoration: none;
+background-color:#141c1a;
+border: 1px  solid #232b29;
+border-radius: 7px;
+padding: 5px;
+color: #e6edeb;
+transition: 0.3s ease;
+}
+footer a:hover{
+background-color: #17201e;
+border-radius: 7px;
 }
