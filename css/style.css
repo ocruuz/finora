@@ -103,9 +103,23 @@ object-fit: cover;
 display: grid;
 padding: 5px;
 }
+
 .filtros{
 color:#e6edeb;
 padding: 9px;
+}
+.formfiltros select{
+background-color: #141c1a;
+border: 1px solid #1f2a27;
+border-radius: 6px;
+padding: 5px;
+margin: 3px;
+color: #e6edeb;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+.formfiltros select:hover{
+background-color: #17201e;
+border-radius: 6px;
 }
 .filtros .Btn-filtro{
 background-color: #151A19;
@@ -114,6 +128,11 @@ color: #e6edeb;
 border-radius: 5px;
 padding: 5px;
 margin-top: 14px;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+.filtros .Btn-filtro:hover{
+background-color: #17201e;
+border-radius: 6px;
 }
 .financial-cards{
     display: flex;
@@ -123,10 +142,15 @@ margin-top: 14px;
 .cards{
     flex: 1;
     padding: 20px;
-    border-radius: 12px;
+    border-radius: 6px;
     background-color: #151A19;
     border: 1px  solid #232b29;
     color: #e6edeb;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.cards:hover{
+background-color: #17201e;
+border-radius: 6px;
 }
 .card-saldo h2{
 margin-bottom: 10px;
@@ -206,6 +230,52 @@ color: #34d399;
 }
 table .valor-negativo{
 color: #f87171;
+}
+#nova-transacao{
+color: #e6edeb;
+padding: 2px;
+margin-left: 16px;
+border-radius: 4px;
+margin-top: 12px;
+}
+#nova-transacao select{
+background-color: #141c1a;
+border: 1px solid #1f2a27;
+color: #e6edeb;
+border-radius: 6px;
+padding: 6px;
+margin: 4px;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+#nova-transacao input{
+background-color: #141c1a;
+border: 1px solid #1f2a27;
+color: #e6edeb;
+border-radius: 6px;
+padding: 6px;
+margin: 4px;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+#nova-transacao select:hover{
+background-color: #17201e;
+border-radius: 6px;
+}
+#nova-transacao input:hover{
+background-color: #17201e;
+border-radius: 6px;
+}
+#nova-transacao button{
+background-color: #151A19;
+border: 1px  solid #232b29;
+color: #e6edeb;
+border-radius: 6px;
+padding: 5px;
+margin-top: 14px;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+#nova-transacao button:hover{
+background-color: #17201e;
+border-radius: 6px;
 }
 footer{
 text-align: center;
